@@ -1,4 +1,4 @@
-# 2FA 验证器 (2FA Authenticator)
+# 2FA 验证器 (2FA Authenticator)，安卓两步验证app，代替google身份验证器
 
 极简安卓两步验证客户端，纯 Java 手写，无 AndroidX，APK 约 300KB。
 
