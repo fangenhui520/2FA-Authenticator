@@ -4,6 +4,7 @@
 
 A minimal Android TOTP/HOTP authenticator, pure Java, no AndroidX. APK ~300KB.
 
+直接下载使用：https://raw.githubusercontent.com//fangenhui520/2FA-Authenticator/main/2fa-%E9%AA%8C%E8%AF%81%E5%99%A8-1.0.apk
 ## 功能 / Features
 
 - TOTP / HOTP 验证码，点按复制，七彩渐变倒计时进度条，蓝色验证码数字
@@ -32,6 +33,3 @@ A minimal Android TOTP/HOTP authenticator, pure Java, no AndroidX. APK ~300KB.
 - `app/src/com/logan/auth2fa/MainActivity.java` — 全部逻辑
 - `app/src/com/logan/auth2fa/ScanActivity.java` — 扫码页
 - `app/AndroidManifest.xml`
-
-
-直接下载使用：https://github.com/fangenhui520/2FA-Authenticator/blob/main/2fa-%E9%AA%8C%E8%AF%81%E5%99%A8-1.0.apk
