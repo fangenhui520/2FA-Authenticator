@@ -3,8 +3,8 @@
 极简安卓两步验证客户端，纯 Java 手写，无 AndroidX，APK 约 300KB。
 
 A minimal Android TOTP/HOTP authenticator, pure Java, no AndroidX. APK ~300KB.
-[安卓2FA验证器，替代google验证器，极简](https://raw.githubusercontent.com/fangenhui520/2FA-Authenticator/main/IMG_20261230_182834.jpg)
-[安卓2FA验证器，替代google验证器，TOTP](https://raw.githubusercontent.com/fangenhui520/2FA-Authenticator/main/IMG_20261230_182853.jpg)
+![安卓2FA验证器，替代google验证器，极简](https://raw.githubusercontent.com/fangenhui520/2FA-Authenticator/main/IMG_20261230_182834.jpg)
+![安卓2FA验证器，替代google验证器，TOTP](https://raw.githubusercontent.com/fangenhui520/2FA-Authenticator/main/IMG_20261230_182853.jpg)
 
 直接下载使用：https://raw.githubusercontent.com/fangenhui520/2FA-Authenticator/main/2fa-%E9%AA%8C%E8%AF%81%E5%99%A8-1.0.apk
 ## 功能 / Features
